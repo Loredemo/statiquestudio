@@ -178,6 +178,7 @@ h2 { margin-bottom: 0; font-size: clamp(30px, 4.3vw, 48px); font-weight: 730; li
 .preview-secure span { margin-right: 4px; color: #76b5ff; }
 .soft-section { background: #eaf0f6; }
 .tag { display: inline-block; margin-bottom: 8px; color: var(--blue); font-size: 9px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
+.coming-list { display: grid; gap: 16px; }
 .coming-card { display: grid; grid-template-columns: 64px 1fr auto; align-items: start; gap: 22px; padding: 30px; border: 1px solid #dce3eb; border-radius: 20px; background: #fff; }
 .coming-icon { width: 54px; height: 54px; display: grid; place-items: center; border-radius: 16px; background: #edf2ff; color: var(--blue); font-size: 23px; }
 .coming-card h3 { margin: 0 0 7px; font-size: 24px; }
